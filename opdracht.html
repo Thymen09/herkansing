@@ -1,0 +1,48 @@
+
+// ============================================================
+// STAP 3 – Functie die de producten sorteert
+// ============================================================
+ 
+// Maak een functie sortProducts die één parameter krijgt: keuze
+// (dat wordt 'laag-hoog' of 'hoog-laag').
+//
+//   Maak een KOPIE van allProducts en sla die op in een nieuwe
+//   variabele, bijvoorbeeld sorted.
+//   WAAROM? sort() verandert de array zelf. Met een kopie blijft
+//   allProducts in de originele volgorde.
+//   TIP: een kopie maak je met [...naamVanDeArray]
+//
+//   ALS keuze gelijk is aan 'laag-hoog':
+//     Sorteer sorted met sort().
+//     sort() vergelijkt steeds twee producten: a en b.
+//     Trek de PRIJS van b af van de PRIJS van a.
+//
+//   ANDERS ALS keuze gelijk is aan 'hoog-laag':
+//     Sorteer sorted met sort(), maar nu andersom:
+//     trek de PRIJS van a af van de PRIJS van b.
+//
+//   Roep renderProducts aan en geef sorted mee.
+ 
+// LET OP: a en b zijn hele producten, geen getallen!
+// Je moet dus echt de prijs van het product gebruiken,
+// anders werkt het sorteren niet.
+ 
+ 
+// ============================================================
+// STAP 4 – Luisteren naar de sorteer-dropdown
+// ============================================================
+ 
+// Voeg een addEventListener toe aan de sorteer-dropdown.
+// Gebruik het event 'change' (dat gaat af als je iets anders kiest).
+//
+//   Roep binnen de listener sortProducts aan en geef de gekozen
+//   waarde mee. Die vind je in event.target.value
+ 
+ 
+// ============================================================
+// STAP 5 – Alles starten
+// ============================================================
+ 
+// Roep helemaal onderaan je bestand loadProducts aan,
+// zodat de producten geladen worden als de pagina opent.
+ 
